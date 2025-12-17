@@ -1,0 +1,18 @@
+/* src/App.css */
+.App {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.container {
+  padding-bottom: 50px;
+}
+
+.card {
+  margin-bottom: 20px;
+}
+
+.pagination {
+  justify-content: center;
+  margin-top: 20px;
+}
